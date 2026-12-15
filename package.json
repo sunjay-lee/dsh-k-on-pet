@@ -1,6 +1,6 @@
 {
   "name": "dsh-k-on-pet",
-  "version": "0.6.2",
+  "version": "0.7.0",
   "description": "《轻音少女》五位角色的 DSH Web 桌宠：任意方位行走、待机/点击/双击动作、茶桌与自动回位。",
   "type": "module",
   "main": "lib/index.js",
@@ -38,7 +38,8 @@
         "0.1.7-rc.2": "incompatible",
         "0.2.0-rc.1": "compatible",
         "0.2.0-rc.2": "compatible",
-        "0.2.1-rc.2": "compatible"
+        "0.2.1-rc.2": "compatible",
+        "0.3.0-rc.2": "compatible"
       }
     },
     "client": {
@@ -50,9 +51,9 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.4",
-    "@deepseek-ai/dsh-client-ui-layout": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.2.0-rc.1",
-    "react": "^18.2.0"
+    "@deepseek-ai/dsh-client-ui-layout": "^0.2.0-rc.1 || >=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": "^0.2.0-rc.1 || >=0.3.0-rc.1 <0.4.0-0",
+    "react": "^19.3.1"
   },
   "scripts": {
     "build": "node scripts/build-client.mjs",
