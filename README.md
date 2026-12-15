@@ -28,7 +28,7 @@
 
 ## 安装
 
-要求：DSH `0.2.x` 的 **Web** profile（桌面端或 `dsh web`）。
+要求：DSH `0.2.x` 或 `0.3.x` 的 **Web** profile（桌面端或 `dsh web`）。
 
 ```bash
 dsh plugin --profile web add github:sunjay-lee/dsh-k-on-pet
@@ -98,7 +98,7 @@ npm run test:smoke   # 可选：无头 Chrome 冒烟测试（需要 CHROME_BIN�
 
 | 项 | 说明 |
 | --- | --- |
-| DSH | `0.2.0-rc.1` / `0.2.0-rc.2` / `0.2.1-rc.2` |
+| DSH | `0.2.0-rc.1` / `0.2.0-rc.2` / `0.2.1-rc.2` / `0.3.0-rc.2` |
 | profile | `web`（桌面端或浏览器） |
 | 平台 | Canvas 2D、WebAudio、Pointer Events、`localStorage` |
 | 不适用 | TUI / headless profile |
